@@ -1,0 +1,20 @@
+name: ki_lagbe
+description: "Ki Lagbe - Your daily needs price comparison platform"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  # No assets section needed since we're using Material Icons only
